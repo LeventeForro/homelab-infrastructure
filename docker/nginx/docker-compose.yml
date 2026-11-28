@@ -1,0 +1,10 @@
+
+services:
+  nginx:
+    image: nginx:alpine
+    container_name: homelab-nginx
+    restart: unless-stopped
+    ports:
+      - "192.168.56.101:8080:80"
+    volumes:
+      - ./html:/usr/share/nginx/html:ro

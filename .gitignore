@@ -1,0 +1,25 @@
+
+# Uptime Kuma database and persistent data
+docker/uptime-kuma/data/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and backups
+*.log
+*.backup
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
